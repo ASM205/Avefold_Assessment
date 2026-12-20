@@ -2,6 +2,8 @@
 
 A responsive profile webpage for Anusha Suresh Mysore.
 
+**Live site** — [View the profile card](https://asm205.github.io/Avefold_Assessment/)
+
 ## Features
 
 - Mountain-inspired light and dark themes
